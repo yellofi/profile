@@ -279,6 +279,22 @@ body.preview-open{overflow:hidden}
 .achievement-details>summary:hover .disclosure-action{border-color:var(--accent);background:#f7faff}.achievement-details>summary:hover{color:var(--accent)}
 #seminar-more-toggle{display:flex;justify-content:center;align-items:center;gap:.8rem;width:100%;padding:.8rem 1rem;margin:.8rem 0 1rem;border:1px solid var(--border);border-radius:5px;background:var(--bg);color:var(--accent);font:inherit;font-size:.82rem;cursor:pointer}#seminar-more-toggle:hover{border-color:var(--accent);background:#f7faff}#seminar-more-toggle[hidden],#seminar-more[hidden]{display:none}
 @media(max-width:520px){.disclosure-action{font-size:.72rem;padding:.3rem .5rem}}
+/* Understated trajectory + domain-agnostic R&D principles bridge */
+.focus-bridge{margin:2rem 0 2.25rem}
+.bridge-label{font-size:.7rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--subtle);margin-bottom:.75rem}
+.trajectory-track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.55rem;margin-bottom:1.35rem}
+.traj-step{display:block;text-decoration:none;color:inherit;padding:.55rem .65rem;border:1px solid var(--border);border-radius:4px;background:var(--bg);transition:border-color .15s ease,background .15s ease}
+.traj-step:hover{border-color:#bdbdbd;background:#fafafa}
+.traj-step.is-current{border-color:var(--text)}
+.traj-org{display:flex;align-items:baseline;justify-content:space-between;gap:.35rem;font-size:.78rem;font-weight:600;color:var(--text)}
+.traj-year{font-size:.66rem;font-weight:400;color:var(--subtle);white-space:nowrap}
+.traj-focus{font-size:.72rem;color:var(--muted);margin-top:.22rem;line-height:1.4}
+.method-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.35rem;padding-top:1.15rem;border-top:1px solid var(--border)}
+.method-item-head{font-size:.82rem;font-weight:600;color:var(--text);margin-bottom:.28rem}
+.method-item-num{color:var(--subtle);font-weight:500;margin-right:.3rem}
+.method-item p{font-size:.79rem;color:var(--muted);line-height:1.65}
+@media(max-width:760px){.trajectory-track{grid-template-columns:repeat(2,minmax(0,1fr))}.method-grid{grid-template-columns:1fr;gap:.9rem}}
+@media(max-width:460px){.trajectory-track{grid-template-columns:1fr}}
 [hidden]{display:none !important}
 </style>
 <link rel="icon" type="image/svg+xml" href="favicon-yellow-v2.svg">
@@ -300,8 +316,51 @@ body.preview-open{overflow:hidden}
 
   </div>
 
-<p class="intro" data-ko="문제 정의와 데이터셋 구축부터 모델 개선, 제품 통합까지 2D 이미지 분석 전반을 경험한 AI Research Engineer입니다. 의료 영상 AI 파이프라인 개발을 거쳐, 현재는 모티프드라이브(Motif Drive)에서 End-to-End 자율주행을 위한 Data-centric 머신러닝을 연구·개발하고 있습니다. 데이터·모델링·평가를 아우르는 반복 실험으로 실질적인 성능을 확보하고, 효율적이고 지속 가능한 AI R&amp;D를 위한 재사용 가능한 워크플로우를 구축합니다." data-en="I’m an AI Research Engineer with experience in 2D image analysis, from problem definition and dataset development to model improvement and product integration. After developing AI pipelines for medical imaging, I’m now working on data-centric machine learning for end-to-end autonomous driving at Motif Drive. I focus on practical performance by iterating across data, modeling, and evaluation, while building reusable workflows for efficient, sustainable AI R&amp;D.">I’m an AI Research Engineer with experience in 2D image analysis, from problem definition and dataset development to model improvement and product integration. After developing AI pipelines for medical imaging, I’m now working on data-centric machine learning for end-to-end autonomous driving at Motif Drive. I focus on practical performance by iterating across data, modeling, and evaluation, while building reusable workflows for efficient, sustainable AI R&amp;D.</p>
+<p class="intro" data-ko="Computational Pathology와 MSK Radiology를 비롯한 2D 의료 영상의 인식·정량화 문제를 문제 정의·데이터셋 구축부터 모델 개선, 제품 통합까지 해결해 왔습니다. 현재는 모티프드라이브(Motif Drive)에서 End-to-End 자율주행을 위한 Data-centric 머신러닝을 연구·개발하고 있습니다. 복잡한 산업 문제를 연구 가설과 실험으로 풀고, 데이터·모델·평가 체계를 재사용 가능한 R&amp;D 워크플로우로 발전시키는 AI Research Engineer입니다." data-en="I’m an AI Research Engineer who has tackled recognition and quantification problems in 2D medical imaging—including computational pathology and MSK radiology—from problem definition and dataset development to model improvement and product integration. I now work on data-centric machine learning for end-to-end autonomous driving at Motif Drive, turning complex industrial problems into research hypotheses and experiments while building reusable data, model, and evaluation workflows.">I’m an AI Research Engineer who has tackled recognition and quantification problems in 2D medical imaging—including computational pathology and MSK radiology—from problem definition and dataset development to model improvement and product integration. I now work on data-centric machine learning for end-to-end autonomous driving at Motif Drive, turning complex industrial problems into research hypotheses and experiments while building reusable data, model, and evaluation workflows.</p>
 </div></div>
+
+  <hr>
+
+  <section class="focus-bridge" id="trajectory" aria-label="Career trajectory and R&D principles">
+    <div class="bridge-label" data-ko="도메인 확장 궤적 · 2019 – 현재" data-en="Domain Trajectory · 2019 – Present">Domain Trajectory · 2019 – Present</div>
+    <div class="trajectory-track">
+      <a class="traj-step" href="#experience-postech">
+        <div class="traj-org"><span>POSTECH</span><span class="traj-year">2019–21</span></div>
+        <div class="traj-focus" data-ko="캡슐내시경 CNN · 결함 탐지" data-en="Endoscopy CNN · Fault Detection">Endoscopy CNN · Fault Detection</div>
+      </a>
+      <a class="traj-step" href="#experience-deepbio">
+        <div class="traj-org"><span data-ko="딥바이오" data-en="DeepBio">DeepBio</span><span class="traj-year">2022–25</span></div>
+        <div class="traj-focus" data-ko="범용 IHC · SAM HITL 도구" data-en="Universal IHC · SAM HITL">Universal IHC · SAM HITL</div>
+      </a>
+      <a class="traj-step" href="#experience-connective">
+        <div class="traj-org"><span data-ko="코넥티브" data-en="Connective">Connective</span><span class="traj-year">2025–26</span></div>
+        <div class="traj-focus" data-ko="MSK X-ray VFM · DINOv3" data-en="MSK X-ray VFM · DINOv3">MSK X-ray VFM · DINOv3</div>
+      </a>
+      <a class="traj-step" href="#experience-rebuilderai">
+        <div class="traj-org"><span data-ko="리빌더에이아이" data-en="RebuilderAI">RebuilderAI</span><span class="traj-year">2026</span></div>
+        <div class="traj-focus" data-ko="3D 의류 생성 · 멀티 에이전트" data-en="3D Garment Gen · Agents">3D Garment Gen · Agents</div>
+      </a>
+      <a class="traj-step is-current" href="#experience-motifdrive">
+        <div class="traj-org"><span data-ko="모티프드라이브" data-en="Motif Drive">Motif Drive</span><span class="traj-year" data-ko="현재" data-en="Now">Now</span></div>
+        <div class="traj-focus" data-ko="E2E 자율주행 · Data-centric" data-en="E2E Driving · Data-centric">E2E Driving · Data-centric</div>
+      </a>
+    </div>
+
+    <div class="method-grid">
+      <div class="method-item">
+        <div class="method-item-head"><span class="method-item-num">01</span><span data-ko="Data · 풀어야 할 문제 정의" data-en="Data · Define the right problems">Data · Define the right problems</span></div>
+        <p data-ko="실패 사례를 분석하고 애매한 라벨 기준을 합의하며, 고품질 데이터를 반복 확보할 도구를 직접 구축합니다." data-en="Inspect failure modes, align ambiguous labeling criteria, and build tools to curate high-signal datasets.">Inspect failure modes, align ambiguous labeling criteria, and build tools to curate high-signal datasets.</p>
+      </div>
+      <div class="method-item">
+        <div class="method-item-head"><span class="method-item-num">02</span><span data-ko="Modeling · 최종 목표에 정렬" data-en="Modeling · Align with final error">Modeling · Align with final error</span></div>
+        <p data-ko="중간 단계의 연쇄보다 최종 계측·판단 오차에 직접 정렬된 모델 구조와 단계적 학습을 설계합니다." data-en="Replace brittle intermediate chains with architectures and curriculum loops aligned directly to final error.">Replace brittle intermediate chains with architectures and curriculum loops aligned directly to final error.</p>
+      </div>
+      <div class="method-item">
+        <div class="method-item-head"><span class="method-item-num">03</span><span data-ko="Evaluation · 시스템 단위 검증" data-en="Evaluation · Close the system loop">Evaluation · Close the system loop</span></div>
+        <p data-ko="개별 모델 지표와 실제 시스템 성능의 간극을 진단하고, 재사용 가능한 평가 체계로 역량을 축적합니다." data-en="Separate component metrics from real-world outcomes and standardize benchmarks so each iteration compounds.">Separate component metrics from real-world outcomes and standardize benchmarks so each iteration compounds.</p>
+      </div>
+    </div>
+  </section>
 
   <hr>
 
